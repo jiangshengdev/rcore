@@ -50,7 +50,7 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://rcore.jiangshengdev.com',
+  url: isVercel ? 'https://rcore.jiangshengdev.com' : 'https://jiangshengdev.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl, // Vercel 用根路径，GitHub Pages 用仓库名
